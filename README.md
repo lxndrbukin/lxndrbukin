@@ -4,7 +4,7 @@
   <img src="https://www.codewars.com/users/lxndrbukin/badges/large">
 </p>
 
-**Junior Software Developer**  
+**Junior Software Engineer**  
 Birmingham, UK  
 *Building production-ready systems and intelligent applications — one commit at a time.*
 
